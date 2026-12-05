@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maureen's Bakery - Karatina</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff8f0;color:#333}
+header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:15px 20px;position:sticky;top:0;box-shadow:0 2px 10px #00000010;z-index:10}
+header b{font-size:20px;color:#d92b2b}
+header b span{color:#ff8c1a}
+header a{margin-left:12px;text-decoration:none;color:#333;font-size:14px;font-weight:bold}
+.hero{background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1551024601-bec78aea704b?w=900');background-size:cover;background-position:center;color:white;text-align:center;padding:80px 20px}
+.hero h1{font-size:42px;line-height:1.1}
+.hero h1 span{color:#ffb703}
+.hero p{margin:15px auto;max-width:500px}
+.btn{background:#d92b2b;color:white;padding:13px 25px;border:none;border-radius:25px;font-weight:bold;font-size:16px;text-decoration:none;display:inline-block;margin:5px}
+.btn2{background:#25D366}
+.section{padding:40px 20px;text-align:center;max-width:900px;margin:auto}
+.section h2{font-size:28px;color:#d92b2b;margin-bottom:10px}
+.section p{color:#666;line-height:1.6}
+.cards{display:flex;gap:15px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.card{background:white;border-radius:15px;overflow:hidden;width:260px;box-shadow:0 5px 15px #00000010;text-align:left}
+.card img{width:100%;height:170px;object-fit:cover}
+.card div{padding:15px}
+.card h3{margin-bottom:5px}
+.card p{font-size:13px}
+.price{color:#d92b2b;font-weight:bold;font-size:18px;margin:8px 0;display:block}
+.order{background:#25D366;color:white;border:none;padding:10px 15px;border-radius:20px;width:100%;font-weight:bold;font-size:15px}
+.badge{display:inline-block;background:#ffe8cc;color:#d92b2b;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold;margin:3px}
+.about{background:#fff0e0;display:flex;gap:20px;flex-wrap:wrap;align-items:center;text-align:left;padding:40px 20px;max-width:900px;margin:auto;border-radius:20px}
+.about img{width:300px;max-width:100%;border-radius:15px}
+.testi{background:white;padding:20px;border-radius:15px;margin:10px;box-shadow:0 3px 10px #00000010}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
+footer{background:#2b0a0a;color:white;text-align:center;padding:30px 20px}
+footer a{color:#ffb703;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header>
+<b>Maureen's <span>Bakery</span> 🍩</b>
+<div><a href="#menu">Menu</a><a href="#about">About</a><a href="#order">Order</a></div>
+</header>
+
+<div class="hero">
+<p>🍰 KARATINA'S SWEETEST BAKERY 🍩</p>
+<h1>Fresh Cakes & Donuts<br><span>Made With Love</span></h1>
+<p>From birthday cakes to soft yummy donuts - baked fresh every morning in Karatina.</p><br>
+<a class="btn" href="#menu">View Menu ↓</a>
+<a class="btn btn2" href="https://wa.me/254103039560?text=Hi%20Maureen!%20I%20want%20to%20order%20cake">Order on WhatsApp</a>
+</div>
+
+<div class="section" id="menu">
+<h2>Our Menu</h2>
+<p>All cakes are made on order. Call 2 days before for big cakes.</p>
+
+<h3 style="margin-top:25px">🎂 CAKES</h3>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"><div><h3>Vanilla Cake</h3><p>Soft, moist & creamy vanilla</p><span class="badge">1KG</span><span class="price">KSh 1,500</span><button class="order" onclick="order('Vanilla Cake 1KG - KSh 1500')">Order This</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600"><div><h3>Chocolate Cake</h3><p>Rich chocolate, everybody's favourite</p><span class="badge">1KG</span><span class="price">KSh 1,800</span><button class="order" onclick="order('Chocolate Cake 1KG - KSh 1800')">Order This</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1562777717-dc6984f65a63?w=600"><div><h3>Birthday Cake</h3><p>Custom design + your name & message</p><span class="badge">2KG</span><span class="price">KSh 3,500</span><button class="order" onclick="order('Birthday Cake 2KG - KSh 3500')">Order This</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=600"><div><h3>Black Forest</h3><p>Chocolate, cherries & cream</p><span class="badge">1KG</span><span class="price">KSh 2,000</span><button class="order" onclick="order('Black Forest 1KG - KSh 2000')">Order This</button></div></div>
+</div>
+
+<h3 style="margin-top:30px">🍩 DONUTS</h3>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600"><div><h3>Glazed Donut</h3><p>Classic soft glazed donut</p><span class="price">KSh 100</span><button class="order" onclick="order('Glazed Donut - KSh 100')">Order This</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=600"><div><h3>Chocolate Donut</h3><p>Chocolate topping + sprinkles</p><span class="price">KSh 150</span><button class="order" onclick="order('Chocolate Donut - KSh 150')">Order This</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=600"><div><h3>Box of 6 Donuts</h3><p>Mixed flavours - best for family</p><span class="price">KSh 600</span><button class="order" onclick="order('Box of 6 Donuts - KSh 600')">Order This</button></div></div>
+</div>
+</div>
+
+<div class="section" id="about">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600">
+<div style="flex:1">
+<h2>Meet Maureen 👩‍🍳</h2>
+<p>Hi! I'm Maureen from Karatina. I started baking from my home kitchen because I love seeing people smile when they taste something sweet.</p><br>
+<p>✅ Fresh every day<br>✅ Custom birthday & wedding cakes<br>✅ Delivery around Karatina Town<br>✅ Affordable prices</p>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>What Customers Say ❤️</h2>
+<div class="cards">
+<div class="testi"><p>"The chocolate cake was so soft! My kids finished it in one day."</p><b>- Wanjiru, Karatina</b></div>
+<div class="testi"><p>"Ordered donuts for my office, everyone loved them. Very fresh."</p><b>- Kamau, Karatina</b></div>
+<div class="testi"><p>"Maureen made the best birthday cake for my daughter."</p><b>- Njeri, Nyeri</b></div>
+</div>
+</div>
+
+<div class="section" id="order">
+<h2>Order Now</h2>
+<p>Fill this and it will open WhatsApp automatically</p>
+<input id="name" placeholder="Your Name">
+<select id="item"><option>Vanilla Cake 1KG - KSh 1500</option><option>Chocolate Cake 1KG - KSh 1800</option><option>Birthday Cake 2KG - KSh 3500</option><option>Black Forest - KSh 2000</option><option>Glazed Donut - KSh 100</option><option>Box of 6 Donuts - KSh 600</option></select>
+<input id="date" type="date">
+<textarea id="msg" placeholder="Any message on cake? e.g Happy Birthday Wanjiku"></textarea>
+<button class="btn btn2" onclick="sendOrder()">Send Order on WhatsApp →</button>
+</div>
+
+<footer>
+<h2>Maureen's Bakery 🍩</h2>
+<p>Karatina Town, Nyeri County, Kenya<br>Open: Mon - Sat, 7am - 7pm<br>Phone / WhatsApp: <a href="https://wa.me/254103039560">0103 039 560</a></p><br>
+<p>© 2026 Maureen's Bakery - Made with Love in Karatina</p>
+</footer>
+
+<script>
+function order(item){
+  window.location.href="https://wa.me/254103039560?text=Hi Maureen! I want to order: " + item;
+}
+function sendOrder(){
+  let n=document.getElementById('name').value;
+  let i=document.getElementById('item').value;
+  let d=document.getElementById('date').value;
+  let m=document.getElementById('msg').value;
+  let text="Hi Maureen! My name is "+n+". I want to order: "+i+". Date needed: "+d+". Message: "+m;
+  window.location.href="https://wa.me/254103039560?text="+encodeURIComponent(text);
+}
+
+
+function sendOrder(){
+  let n=document.getElementById('name').value;
+  let i=document.getElementById('item').value;
+  let d=document.getElementById('date').value;
+  let m=document.getElementById('msg').value;
+  let text="Hi Maureen! My name is "+n+". I want to order: "+i+". Date needed: "+d+". Message: "+m;
+  window.open("https://wa.me/254103039560?text="+encodeURIComponent(text), "_blank");
+}
+</script>
+</body>
+</html>
